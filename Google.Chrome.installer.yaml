@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.0.0.schema.json
 
 PackageIdentifier: Google.Chrome
-PackageVersion: 159.0.8154.108
+PackageVersion: 159.0.8154.113
 Platform:
 - Windows.Desktop
 MinimumOSVersion: 10.0.0.0
@@ -25,8 +25,8 @@ Installers:
   InstallerType: msi
   Scope: machine
   InstallerUrl: https://dl.google.com/dl/chrome/install/GoogleChromeStandaloneEnterprise64.msi
-  InstallerSha256: D5659CE5FFF6C59A2A74A5E7C3C8AE5D0D353A1FB8700240B9A01090BA17E701
+  InstallerSha256: 530D3DEB436DDA7D8F83C03A86043B31023D1DFF9F853000916467630A3FE6B9
   UpgradeBehavior: install
-  ProductCode: '{D7C86562-D333-35A5-B80B-EA069CA90851}'
+  ProductCode: '{3BB9EA8C-8ED1-32BE-B987-81824D84FA03}'
 ManifestType: installer
 ManifestVersion: 1.0.0
